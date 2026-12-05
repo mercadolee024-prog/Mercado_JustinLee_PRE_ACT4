@@ -1,0 +1,36 @@
+
+<h2>Data Binding Demonstration</h2>
+
+<section>
+  <h3>1. Interpolation</h3>
+  <p>Student Name: {{ studentName }}</p>
+  <p>Course: {{ course }}</p>
+  <p>Skill: {{ skillName }}</p>
+</section>
+
+<section>
+  <h3>2. Property Binding</h3>
+  <p>Skill Level: {{ skillLevel }}%</p>
+  <progress [value]="skillLevel" max="100"></progress>
+</section>
+
+<section>
+  <h3>3. Event Binding</h3>
+  <p>Current Level: {{ skillLevel }}%</p>
+  <button (click)="increaseLevel()">Increase Level</button>
+  <button (click)="decreaseLevel()">Decrease Level</button>
+</section>
+
+<section>
+  <h3>4. Two-Way Binding</h3>
+
+  <label>Enter your name:</label>
+  <input [(ngModel)]="typedName" placeholder="Type your name">
+
+  <label>Enter your message:</label>
+  <input [(ngModel)]="message" placeholder="Type your message">
+
+  <h3>Live Preview</h3>
+  <p>Name: {{ typedName }}</p>
+  <p>Message: {{ message }}</p>
+</section>

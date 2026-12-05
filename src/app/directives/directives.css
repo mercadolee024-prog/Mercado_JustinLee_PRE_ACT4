@@ -1,0 +1,42 @@
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid #DCE8ED;
+}
+
+h2, h3 {
+  color: #651D32;
+}
+
+button {
+  padding: 10px 16px;
+  background: #651D32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.project {
+  padding: 10px;
+  margin: 10px 0;
+  background: #F4F8FA;
+  border-left: 4px solid #651D32;
+}
+
+select {
+  padding: 10px;
+  margin: 10px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #B8DCE8;
+  color: #263746;
+  border-radius: 20px;
+  font-weight: bold;
+}

@@ -1,0 +1,53 @@
+
+<h2>Directives and Built-in Control Flow</h2>
+
+<section>
+  <h3>A. &#64;if — Show or Hide Projects</h3>
+
+  <button (click)="showProjects = !showProjects">
+    {{ showProjects ? 'Hide Projects' : 'Show Projects' }}
+  </button>
+
+  @if (showProjects) {
+    <p>My projects are currently visible!</p>
+  } @else {
+    <p>My projects are hidden.</p>
+  }
+</section>
+
+<section>
+  <h3>B. &#64;for — My Projects</h3>
+
+  @for (project of projects; track project.name) {
+    <div class="project">
+      <h4>{{ project.name }}</h4>
+      <p>Technologies: {{ project.technologies }}</p>
+    </div>
+  } @empty {
+    <p>No projects available.</p>
+  }
+</section>
+
+<section>
+  <h3>C. &#64;switch — Proficiency Level</h3>
+
+  <label>Select proficiency:</label>
+
+  <select [(ngModel)]="proficiency">
+    <option value="Beginner">Beginner</option>
+    <option value="Intermediate">Intermediate</option>
+    <option value="Advanced">Advanced</option>
+  </select>
+
+  @switch (proficiency) {
+    @case ('Beginner') {
+      <p class="badge">Beginner — Learning the basics</p>
+    }
+    @case ('Intermediate') {
+      <p class="badge">Intermediate — Can work independently</p>
+    }
+    @case ('Advanced') {
+      <p class="badge">Advanced — Strong knowledge and skills</p>
+    }
+  }
+</section>

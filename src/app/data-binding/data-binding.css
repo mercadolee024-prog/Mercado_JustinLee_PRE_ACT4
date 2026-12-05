@@ -1,0 +1,38 @@
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  border: 1px solid #DCE8ED;
+}
+
+h2, h3 {
+  color: #651D32;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 16px;
+  background: #651D32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  padding: 10px;
+  margin: 8px 0 16px;
+  border: 1px solid #DCE8ED;
+  border-radius: 6px;
+}
+
+progress {
+  width: 100%;
+  max-width: 400px;
+  accent-color: #651D32;
+}

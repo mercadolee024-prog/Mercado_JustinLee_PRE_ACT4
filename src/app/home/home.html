@@ -1,0 +1,21 @@
+<app-header
+  [fullName]="fullName"
+  [location]="location"
+  [email]="email"
+  [phone]="phone"
+  [profile]="profile">
+</app-header>
+
+<app-profile-card></app-profile-card>
+
+<app-skills
+  [skills]="skills"
+  (skillSelected)="onSkillSelected($event)">
+</app-skills>
+
+<p>{{ message }}</p>
+
+<app-footer
+  [fullName]="fullName"
+  [proficiencies]="proficiencies">
+</app-footer>

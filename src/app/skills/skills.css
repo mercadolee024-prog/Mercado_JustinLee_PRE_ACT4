@@ -1,0 +1,37 @@
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 30px;
+}
+
+.skill {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #F4F8FA;
+  color: #651D32;
+  border: 1px solid #B8DCE8;
+  border-radius: 30px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.skill:hover {
+  background: #651D32;
+  color: #FFFFFF;
+  border-color: #651D32;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(101, 29, 50, 0.18);
+}
+
+.skill:focus-visible {
+  outline: 3px solid #B8DCE8;
+  outline-offset: 3px;
+}
+

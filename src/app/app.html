@@ -1,0 +1,28 @@
+<header class="navbar">
+  <h2>My Portfolio</h2>
+
+  <nav>
+    <a
+      routerLink="/"
+      [routerLinkActiveOptions]="{ exact: true }"
+      routerLinkActive="active">
+      Home
+    </a>
+
+    <a
+      routerLink="/data-binding"
+      routerLinkActive="active">
+      Data Binding
+    </a>
+
+    <a
+      routerLink="/directives"
+      routerLinkActive="active">
+      Directives
+    </a>
+  </nav>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
